@@ -84,10 +84,7 @@ pip install pandas numpy seaborn scipy
 
 ## Notes
 
-This is a basic analysis tool created for educational purposes. The code contains intentional typos from the original exercise that should be corrected:
-- Line 4: `datatime` -> `datetime`
-- Line 7: `set_optino` -> `set_option`
-- Lines 9-10: `pdf` -> `pd`
+This is a basic analysis tool created for educational purposes.
 
 ## License
 
